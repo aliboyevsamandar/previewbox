@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Preview Box</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="./logo.png" type="image/x-icon">
+  </head>
+  <body>
+    <div class="app">
+      <!-- CHAP — PREVIEW -->
+      <div class="panel left">
+        <div class="toolbar fancy">
+          <strong>🌈 Preview</strong>
+          <span class="status" id="previewStatus">Auto: ON</span>
+        </div>
+        <iframe
+          id="preview"
+          class="preview"
+          sandbox="allow-scripts allow-forms allow-modals allow-popups"
+        ></iframe>
+        <div class="footer">The HTML/CSS/JS result is visible here!</div>
+      </div>
+
+      <!-- O‘NG — EDITOR -->
+      <div class="panel right">
+        <div class="toolbar">
+          <strong>✍️ Editor</strong>
+          <div class="controls">
+            <button class="btn neon" id="runBtn">▶ Run</button>
+            <label class="chk">
+              <input type="checkbox" id="autoToggle" checked /> Auto
+            </label>
+            <button class="btn neon" id="downloadBtn">⬇ Download</button>
+            <button class="btn neon" id="resetBtn">🔄 Reset</button>
+          </div>
+          <span class="status" id="charCount">0 simv.</span>
+        </div>
+
+        <div class="editor">
+          <textarea
+            id="codeArea"
+            spellcheck="false"
+            autocomplete="off"
+            autocapitalize="off"
+            autocorrect="off"
+          ></textarea>
+        </div>
+
+        <div class="tips">
+          <span>Format: HTML • Live preview</span>
+          <span>Tip: <kbd>Ctrl</kbd> + <kbd>Enter</kbd></span>
+        </div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
